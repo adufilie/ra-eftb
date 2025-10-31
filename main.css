@@ -1,0 +1,90 @@
+body {
+	background: #20262E;
+	padding: 20px;
+	font-family: Helvetica;
+}
+
+h2 {
+	font-weight: bold;
+	margin-bottom: 15px;
+}
+
+#app {
+	background: #fff;
+	border-radius: 4px;
+	padding: 20px;
+	transition: all 0.2s;
+	overflow: hidden;
+}
+
+div.header {
+	font-weight: bold;
+}
+
+.wrap {
+	flex-wrap: wrap;
+}
+
+.wrap > * {
+	margin: 5px 5px 0px 0px;
+}
+
+div.row {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+}
+
+div.table.row {
+	overflow: auto;
+}
+
+div.table.row > div.col:first-child {
+	border-left: 1px solid lightgray;
+}
+
+div.table.row > div.col > div {
+	padding: 5px;
+	line-height: 25px;
+	height: 25px;
+	border-right: 1px solid lightgray;
+	border-bottom: 1px solid lightgray;
+}
+
+div.table.row > div.col > div.image {
+  height: 63px;
+  border-bottom: none;
+	padding-bottom: 0px;
+}
+
+div.table.row > div.col > div:first-child {
+	border-top: 1px solid lightgray;
+	border-bottom: none;
+	padding-bottom: 0px;
+}
+
+span {
+	white-space: nowrap;
+}
+
+span.bold {
+  font-weight: bold;
+}
+
+label > div {
+	display: flex;
+	margin: 5px;
+	height: 25px;
+	line-height: 25px;
+}
+
+input, select {
+	margin-right: 5px;
+	padding: 0px 5px;
+	height: 25px;
+	border: 1px solid gray;
+}
+
+input[name="inferno"], select[name="inferno"] {
+	width: 50px;
+}

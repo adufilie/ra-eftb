@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE groups [
+  <!ELEMENT groups ANY>
+  <!ELEMENT group ANY>
+  <!ELEMENT id ANY>
+  <!ELEMENT type ANY>
+  <!ELEMENT idLeft ANY>
+  <!ELEMENT idCenter ANY>
+  <!ELEMENT idRight ANY>
+  <!ELEMENT world ANY>
+  ]>
+<groups>
+    <!--FOREST-->
+    <group><id>0</id><type>normal</type><idLeft>2</idLeft><idCenter>1</idCenter><idRight>2</idRight><world>forest</world></group>
+    <group><id>1</id><type>normal</type><idLeft>3</idLeft><idCenter>null</idCenter><idRight>3</idRight><world>forest</world></group>
+    <group><id>2</id><type>normal</type><idLeft>4</idLeft><idCenter>6</idCenter><idRight>5</idRight><world>forest</world></group>
+    <group><id>3</id><type>normal</type><idLeft>7</idLeft><idCenter>8</idCenter><idRight>null</idRight><world>forest</world></group>
+    <group><id>4</id><type>normal</type><idLeft>9</idLeft><idCenter>10</idCenter><idRight>null</idRight><world>forest</world></group>
+    <group><id>5</id><type>normal</type><idLeft>null</idLeft><idCenter>240</idCenter><idRight>null</idRight><world>forest</world></group>
+    <group><id>6</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>12</idRight><world>forest</world></group>
+    <group><id>7</id><type>elite</type><idLeft>null</idLeft><idCenter>13</idCenter><idRight>null</idRight><world>forest</world></group>
+    <group><id>8</id><type>elite</type><idLeft>14</idLeft><idCenter>15</idCenter><idRight>16</idRight><world>forest</world></group>
+    <group><id>9</id><type>elite</type><idLeft>null</idLeft><idCenter>232</idCenter><idRight>null</idRight><world>forest</world></group>
+    <group><id>10</id><type>boss</type><idLeft>null</idLeft><idCenter>17</idCenter><idRight>null</idRight><world>forest</world></group>
+    <group><id>11</id><type>boss</type><idLeft>18</idLeft><idCenter>18</idCenter><idRight>19</idRight><world>forest</world></group>
+
+    <!--SWAMP-->
+    <group><id>12</id><type>normal</type><idLeft>206</idLeft><idCenter>207</idCenter><idRight>208</idRight><world>swamp</world></group>
+    <group><id>13</id><type>normal</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>209</idRight><world>swamp</world></group>
+    <group><id>14</id><type>normal</type><idLeft>210</idLeft><idCenter>211</idCenter><idRight>212</idRight><world>swamp</world></group>
+    <group><id>15</id><type>normal</type><idLeft>216</idLeft><idCenter>217</idCenter><idRight>null</idRight><world>swamp</world></group>
+    <group><id>16</id><type>normal</type><idLeft>213</idLeft><idCenter>214</idCenter><idRight>215</idRight><world>swamp</world></group>
+    <group><id>17</id><type>normal</type><idLeft>241</idLeft><idCenter>null</idCenter><idRight>242</idRight><world>swamp</world></group>
+    <group><id>18</id><type>elite</type><idLeft>218</idLeft><idCenter>218</idCenter><idRight>219</idRight><world>swamp</world></group>
+    <group><id>19</id><type>elite</type><idLeft>null</idLeft><idCenter>220</idCenter><idRight>null</idRight><world>swamp</world></group>
+    <group><id>20</id><type>elite</type><idLeft>221</idLeft><idCenter>null</idCenter><idRight>222</idRight><world>swamp</world></group>
+    <group><id>21</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>234</idRight><world>swamp</world></group>
+    <group><id>22</id><type>boss</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>224</idRight><world>swamp</world></group>
+    <group><id>23</id><type>boss</type><idLeft>null</idLeft><idCenter>226</idCenter><idRight>null</idRight><world>swamp</world></group>
+
+    <!--WATER-->
+    <group><id>24</id><type>normal</type><idLeft>20</idLeft><idCenter>24</idCenter><idRight>20</idRight><world>water</world></group>
+    <group><id>25</id><type>normal</type><idLeft>null</idLeft><idCenter>21</idCenter><idRight>null</idRight><world>water</world></group>
+    <group><id>26</id><type>normal</type><idLeft>22</idLeft><idCenter>null</idCenter><idRight>23</idRight><world>water</world></group>
+    <group><id>27</id><type>normal</type><idLeft>25</idLeft><idCenter>26</idCenter><idRight>null</idRight><world>water</world></group>
+    <group><id>28</id><type>normal</type><idLeft>null</idLeft><idCenter>27</idCenter><idRight>null</idRight><world>water</world></group>
+    <group><id>29</id><type>normal</type><idLeft>null</idLeft><idCenter>244</idCenter><idRight>null</idRight><world>water</world></group>
+    <group><id>30</id><type>elite</type><idLeft>null</idLeft><idCenter>30</idCenter><idRight>31</idRight><world>water</world></group>
+    <group><id>31</id><type>elite</type><idLeft>28</idLeft><idCenter>28</idCenter><idRight>28</idRight><world>water</world></group>
+    <group><id>32</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>29</idRight><world>water</world></group>
+    <group><id>33</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>36</idRight><world>water</world></group>
+    <group><id>34</id><type>boss</type><idLeft>null</idLeft><idCenter>34</idCenter><idRight>32</idRight><world>water</world></group>
+    <group><id>35</id><type>boss</type><idLeft>169</idLeft><idCenter>170</idCenter><idRight>171</idRight><world>water</world></group>
+
+    <!--DESERT-->
+    <group><id>36</id><type>normal</type><idLeft>37</idLeft><idCenter>37</idCenter><idRight>37</idRight><world>desert</world></group>
+    <group><id>37</id><type>normal</type><idLeft>38</idLeft><idCenter>null</idCenter><idRight>38</idRight><world>desert</world></group>
+    <group><id>38</id><type>normal</type><idLeft>45</idLeft><idCenter>39</idCenter><idRight>45</idRight><world>desert</world></group>
+    <group><id>39</id><type>normal</type><idLeft>40</idLeft><idCenter>41</idCenter><idRight>40</idRight><world>desert</world></group>
+    <group><id>40</id><type>normal</type><idLeft>43</idLeft><idCenter>null</idCenter><idRight>null</idRight><world>desert</world></group>
+    <group><id>41</id><type>normal</type><idLeft>null</idLeft><idCenter>243</idCenter><idRight>null</idRight><world>desert</world></group>
+    <group><id>42</id><type>elite</type><idLeft>null</idLeft><idCenter>44</idCenter><idRight>null</idRight><world>desert</world></group>
+    <group><id>43</id><type>elite</type><idLeft>null</idLeft><idCenter>114</idCenter><idRight>115</idRight><world>desert</world></group>
+    <group><id>44</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>48</idRight><world>desert</world></group>
+    <group><id>45</id><type>elite</type><idLeft>172</idLeft><idCenter>null</idCenter><idRight>173</idRight><world>desert</world></group>
+    <group><id>46</id><type>boss</type><idLeft>46</idLeft><idCenter>46</idCenter><idRight>47</idRight><world>desert</world></group>
+    <group><id>47</id><type>boss</type><idLeft>49</idLeft><idCenter>49</idCenter><idRight>50</idRight><world>desert</world></group>
+
+    <!--LOSTWORLD-->
+    <group><id>48</id><type>normal</type><idLeft>51</idLeft><idCenter>52</idCenter><idRight>53</idRight><world>lostworld</world></group>
+    <group><id>49</id><type>normal</type><idLeft>54</idLeft><idCenter>null</idCenter><idRight>55</idRight><world>lostworld</world></group>
+    <group><id>50</id><type>normal</type><idLeft>56</idLeft><idCenter>null</idCenter><idRight>57</idRight><world>lostworld</world></group>
+    <group><id>51</id><type>normal</type><idLeft>58</idLeft><idCenter>null</idCenter><idRight>59</idRight><world>lostworld</world></group>
+    <group><id>52</id><type>normal</type><idLeft>60</idLeft><idCenter>61</idCenter><idRight>62</idRight><world>lostworld</world></group>
+    <group><id>53</id><type>normal</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>245</idRight><world>lostworld</world></group>
+    <group><id>54</id><type>elite</type><idLeft>63</idLeft><idCenter>64</idCenter><idRight>65</idRight><world>lostworld</world></group>
+    <group><id>55</id><type>elite</type><idLeft>null</idLeft><idCenter>66</idCenter><idRight>null</idRight><world>lostworld</world></group>
+    <group><id>56</id><type>elite</type><idLeft>null</idLeft><idCenter>67</idCenter><idRight>null</idRight><world>lostworld</world></group>
+    <group><id>57</id><type>elite</type><idLeft>72</idLeft><idCenter>73</idCenter><idRight>74</idRight><world>lostworld</world></group>
+    <group><id>58</id><type>boss</type><idLeft>68</idLeft><idCenter>68</idCenter><idRight>68</idRight><world>lostworld</world></group>
+    <group><id>59</id><type>boss</type><idLeft>null</idLeft><idCenter>70</idCenter><idRight>null</idRight><world>lostworld</world></group>
+
+    <!--VOLCANO-->
+    <group><id>60</id><type>normal</type><idLeft>94</idLeft><idCenter>94</idCenter><idRight>94</idRight><world>volcano</world></group>
+    <group><id>61</id><type>normal</type><idLeft>null</idLeft><idCenter>95</idCenter><idRight>96</idRight><world>volcano</world></group>
+    <group><id>62</id><type>normal</type><idLeft>null</idLeft><idCenter>97</idCenter><idRight>null</idRight><world>volcano</world></group>
+    <group><id>63</id><type>normal</type><idLeft>null</idLeft><idCenter>99</idCenter><idRight>99</idRight><world>volcano</world></group>
+    <group><id>64</id><type>normal</type><idLeft>null</idLeft><idCenter>100</idCenter><idRight>100</idRight><world>volcano</world></group>
+    <group><id>65</id><type>normal</type><idLeft>246</idLeft><idCenter>null</idCenter><idRight>247</idRight><world>volcano</world></group>
+    <group><id>66</id><type>elite</type><idLeft>null</idLeft><idCenter>105</idCenter><idRight>null</idRight><world>volcano</world></group>
+    <group><id>67</id><type>elite</type><idLeft>102</idLeft><idCenter>102</idCenter><idRight>102</idRight><world>volcano</world></group>
+    <group><id>68</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>104</idRight><world>volcano</world></group>
+    <group><id>69</id><type>elite</type><idLeft>null</idLeft><idCenter>108</idCenter><idRight>null</idRight><world>volcano</world></group>
+    <group><id>70</id><type>boss</type><idLeft>null</idLeft><idCenter>101</idCenter><idRight>null</idRight><world>volcano</world></group>
+    <group><id>71</id><type>boss</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>106</idRight><world>volcano</world></group>
+
+    <!--UNDEAD-->
+    <group><id>72</id><type>normal</type><idLeft>75</idLeft><idCenter>76</idCenter><idRight>75</idRight><world>reignofdead</world></group>
+    <group><id>73</id><type>normal</type><idLeft>78</idLeft><idCenter>78</idCenter><idRight>78</idRight><world>reignofdead</world></group>
+    <group><id>74</id><type>normal</type><idLeft>79</idLeft><idCenter>null</idCenter><idRight>80</idRight><world>reignofdead</world></group>
+    <group><id>75</id><type>normal</type><idLeft>77</idLeft><idCenter>77</idCenter><idRight>77</idRight><world>reignofdead</world></group>
+    <group><id>76</id><type>normal</type><idLeft>81</idLeft><idCenter>null</idCenter><idRight>82</idRight><world>reignofdead</world></group>
+    <group><id>77</id><type>normal</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>248</idRight><world>reignofdead</world></group>
+    <group><id>78</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>93</idRight><world>reignofdead</world></group>
+    <group><id>79</id><type>elite</type><idLeft>null</idLeft><idCenter>90</idCenter><idRight>89</idRight><world>reignofdead</world></group>
+    <group><id>80</id><type>elite</type><idLeft>91</idLeft><idCenter>null</idCenter><idRight>92</idRight><world>reignofdead</world></group>
+    <group><id>81</id><type>elite</type><idLeft>null</idLeft><idCenter>233</idCenter><idRight>null</idRight><world>reignofdead</world></group>
+    <group><id>82</id><type>boss</type><idLeft>null</idLeft><idCenter>83</idCenter><idRight>83</idRight><world>reignofdead</world></group>
+    <group><id>83</id><type>boss</type><idLeft>86</idLeft><idCenter>87</idCenter><idRight>88</idRight><world>reignofdead</world></group>
+
+    <!--DRAGON-->
+    <group><id>84</id><type>normal</type><idLeft>null</idLeft><idCenter>116</idCenter><idRight>117</idRight><world>landofdragons</world></group>
+    <group><id>85</id><type>normal</type><idLeft>118</idLeft><idCenter>118</idCenter><idRight>118</idRight><world>landofdragons</world></group>
+    <group><id>86</id><type>normal</type><idLeft>null</idLeft><idCenter>119</idCenter><idRight>null</idRight><world>landofdragons</world></group>
+    <group><id>87</id><type>normal</type><idLeft>null</idLeft><idCenter>120</idCenter><idRight>null</idRight><world>landofdragons</world></group>
+    <group><id>88</id><type>normal</type><idLeft>null</idLeft><idCenter>121</idCenter><idRight>null</idRight><world>landofdragons</world></group>
+    <group><id>89</id><type>normal</type><idLeft>null</idLeft><idCenter>250</idCenter><idRight>null</idRight><world>landofdragons</world></group>
+    <group><id>90</id><type>elite</type><idLeft>null</idLeft><idCenter>125</idCenter><idRight>null</idRight><world>landofdragons</world></group>
+    <group><id>91</id><type>elite</type><idLeft>null</idLeft><idCenter>122</idCenter><idRight>null</idRight><world>landofdragons</world></group>
+    <group><id>92</id><type>elite</type><idLeft>null</idLeft><idCenter>123</idCenter><idRight>null</idRight><world>landofdragons</world></group>
+    <group><id>93</id><type>elite</type><idLeft>null</idLeft><idCenter>251</idCenter><idRight>null</idRight><world>landofdragons</world></group>
+    <group><id>94</id><type>boss</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>127</idRight><world>landofdragons</world></group>
+    <group><id>95</id><type>boss</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>126</idRight><world>landofdragons</world></group>
+
+    <!--VOID 1-->
+    <group><id>96</id><type>normal</type><idLeft>132</idLeft><idCenter>132</idCenter><idRight>132</idRight><world>void1</world></group>
+    <group><id>97</id><type>normal</type><idLeft>null</idLeft><idCenter>133</idCenter><idRight>null</idRight><world>void1</world></group>
+    <group><id>98</id><type>normal</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>134</idRight><world>void1</world></group>
+    <group><id>99</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>135</idRight><world>void1</world></group>
+    <group><id>100</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>136</idRight><world>void1</world></group>
+    <group><id>101</id><type>boss</type><idLeft>null</idLeft><idCenter>137</idCenter><idRight>null</idRight><world>void1</world></group>
+
+    <!--VOID 2-->
+    <group><id>102</id><type>normal</type><idLeft>139</idLeft><idCenter>140</idCenter><idRight>141</idRight><world>void2</world></group>
+    <group><id>103</id><type>normal</type><idLeft>null</idLeft><idCenter>142</idCenter><idRight>null</idRight><world>void2</world></group>
+    <group><id>104</id><type>normal</type><idLeft>null</idLeft><idCenter>143</idCenter><idRight>null</idRight><world>void2</world></group>
+    <group><id>105</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>144</idRight><world>void2</world></group>
+    <group><id>106</id><type>elite</type><idLeft>145</idLeft><idCenter>145</idCenter><idRight>145</idRight><world>void2</world></group>
+    <group><id>107</id><type>boss</type><idLeft>null</idLeft><idCenter>147</idCenter><idRight>null</idRight><world>void2</world></group>
+
+    <!--VOID 3-->
+    <group><id>108</id><type>normal</type><idLeft>148</idLeft><idCenter>148</idCenter><idRight>148</idRight><world>void3</world></group>
+    <group><id>109</id><type>normal</type><idLeft>149</idLeft><idCenter>150</idCenter><idRight>151</idRight><world>void3</world></group>
+    <group><id>110</id><type>normal</type><idLeft>null</idLeft><idCenter>152</idCenter><idRight>null</idRight><world>void3</world></group>
+    <group><id>111</id><type>elite</type><idLeft>null</idLeft><idCenter>153</idCenter><idRight>null</idRight><world>void3</world></group>
+    <group><id>112</id><type>elite</type><idLeft>null</idLeft><idCenter>154</idCenter><idRight>null</idRight><world>void3</world></group>
+    <group><id>113</id><type>boss</type><idLeft>156</idLeft><idCenter>null</idCenter><idRight>155</idRight><world>void3</world></group>
+
+    <!--FINAL LEVEL VOID-->
+    <group><id>114</id><type>elite</type><idLeft>null</idLeft><idCenter>236</idCenter><idRight>236</idRight><world>void4</world></group>
+    <group><id>115</id><type>elite</type><idLeft>null</idLeft><idCenter>237</idCenter><idRight>null</idRight><world>void4</world></group>
+    <group><id>116</id><type>boss</type><idLeft>null</idLeft><idCenter>238</idCenter><idRight>null</idRight><world>void4</world></group>
+
+    <!--FINAL LEVEL CATHEDRAL-->
+    <group><id>117</id><type>elite</type><idLeft>157</idLeft><idCenter>null</idCenter><idRight>158</idRight><world>lostcathedral</world></group>
+    <group><id>118</id><type>elite</type><idLeft>null</idLeft><idCenter>159</idCenter><idRight>null</idRight><world>lostcathedral</world></group>
+    <group><id>119</id><type>boss</type><idLeft>160</idLeft><idCenter>162</idCenter><idRight>161</idRight><world>lostcathedral</world></group>
+
+    <!--FINAL LEVEL LAIR-->
+    <group><id>120</id><type>elite</type><idLeft>227</idLeft><idCenter>227</idCenter><idRight>227</idRight><world>infestedlair</world></group>
+    <group><id>121</id><type>elite</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>228</idRight><world>infestedlair</world></group>
+    <group><id>122</id><type>boss</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>231</idRight><world>infestedlair</world></group>
+
+    <!--SECRET LEVEL STATUE-->
+    <group><id>123</id><type>elite</type><idLeft>128</idLeft><idCenter>null</idCenter><idRight>128</idRight><world>secret</world></group>
+    <group><id>124</id><type>elite</type><idLeft>129</idLeft><idCenter>null</idCenter><idRight>129</idRight><world>secret</world></group>
+    <group><id>125</id><type>boss</type><idLeft>130</idLeft><idCenter>130</idCenter><idRight>131</idRight><world>secret</world></group>
+
+    <!--TOURNAMENT-->
+    <group><id>126</id><type>normal</type><idLeft>270</idLeft><idCenter>270</idCenter><idRight>270</idRight><world>tournamentfinal</world></group>
+    <group><id>127</id><type>boss</type><idLeft>271</idLeft><idCenter>null</idCenter><idRight>272</idRight><world>tournamentfinal</world></group>
+
+    <!--SECRET GOBLIN-->
+    <group><id>128</id><type>normal</type><idLeft>165</idLeft><idCenter>165</idCenter><idRight>165</idRight><world>secret_goblin</world></group>
+    <group><id>129</id><type>elite</type><idLeft>166</idLeft><idCenter>null</idCenter><idRight>166</idRight><world>secret_goblin</world></group>
+    <group><id>130</id><type>boss</type><idLeft>167</idLeft><idCenter>167</idCenter><idRight>168</idRight><world>secret_goblin</world></group>
+
+    <!--SECRET MUSHROOM-->
+    <group><id>131</id><type>normal</type><idLeft>194</idLeft><idCenter>null</idCenter><idRight>194</idRight><world>secret_mushroom</world></group>
+    <group><id>132</id><type>elite</type><idLeft>195</idLeft><idCenter>null</idCenter><idRight>195</idRight><world>secret_mushroom</world></group>
+    <group><id>133</id><type>boss</type><idLeft>196</idLeft><idCenter>197</idCenter><idRight>196</idRight><world>secret_mushroom</world></group>
+
+    <!--SECRET PYRAMID-->
+    <group><id>134</id><type>normal</type><idLeft>198</idLeft><idCenter>198</idCenter><idRight>198</idRight><world>secret_pyramid</world></group>
+    <group><id>135</id><type>elite</type><idLeft>null</idLeft><idCenter>199</idCenter><idRight>null</idRight><world>secret_pyramid</world></group>
+    <group><id>136</id><type>boss</type><idLeft>200</idLeft><idCenter>200</idCenter><idRight>201</idRight><world>secret_pyramid</world></group>
+
+    <!--SECRET TEMPLE-->
+    <group><id>137</id><type>normal</type><idLeft>202</idLeft><idCenter>null</idCenter><idRight>202</idRight><world>secret_temple</world></group>
+    <group><id>138</id><type>elite</type><idLeft>null</idLeft><idCenter>203</idCenter><idRight>null</idRight><world>secret_temple</world></group>
+    <group><id>139</id><type>boss</type><idLeft>204</idLeft><idCenter>204</idCenter><idRight>205</idRight><world>secret_temple</world></group>
+
+    <!--SECRET LAVA-->
+    <group><id>140</id><type>normal</type><idLeft>179</idLeft><idCenter>179</idCenter><idRight>179</idRight><world>secret_lava</world></group>
+    <group><id>141</id><type>elite</type><idLeft>180</idLeft><idCenter>null</idCenter><idRight>180</idRight><world>secret_lava</world></group>
+    <group><id>142</id><type>boss</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>181</idRight><world>secret_lava</world></group>
+
+    <!--SECRET CAVE-->
+    <group><id>143</id><type>normal</type><idLeft>51</idLeft><idCenter>52</idCenter><idRight>53</idRight><world>secret_cave</world></group>
+    <group><id>144</id><type>elite</type><idLeft>176</idLeft><idCenter>null</idCenter><idRight>177</idRight><world>secret_cave</world></group>
+    <group><id>145</id><type>boss</type><idLeft>null</idLeft><idCenter>178</idCenter><idRight>null</idRight><world>secret_cave</world></group>
+
+    <!--SECRET MAUSOLEUM-->
+    <group><id>146</id><type>normal</type><idLeft>182</idLeft><idCenter>183</idCenter><idRight>182</idRight><world>secret_mausoleum</world></group>
+    <group><id>147</id><type>elite</type><idLeft>184</idLeft><idCenter>null</idCenter><idRight>null</idRight><world>secret_mausoleum</world></group>
+    <group><id>148</id><type>boss</type><idLeft>185</idLeft><idCenter>186</idCenter><idRight>185</idRight><world>secret_mausoleum</world></group>
+
+    <!--SECRET NEST-->
+    <group><id>149</id><type>normal</type><idLeft>191</idLeft><idCenter>191</idCenter><idRight>191</idRight><world>secret_nest</world></group>
+    <group><id>150</id><type>elite</type><idLeft>null</idLeft><idCenter>192</idCenter><idRight>192</idRight><world>secret_nest</world></group>
+    <group><id>151</id><type>boss</type><idLeft>193</idLeft><idCenter>190</idCenter><idRight>190</idRight><world>secret_nest</world></group>
+
+    <!--SECRET VOID-->
+    <group><id>152</id><type>normal</type><idLeft>109</idLeft><idCenter>null</idCenter><idRight>109</idRight><world>secret_mine</world></group>
+    <group><id>153</id><type>elite</type><idLeft>110</idLeft><idCenter>109</idCenter><idRight>110</idRight><world>secret_mine</world></group>
+    <group><id>154</id><type>boss</type><idLeft>111</idLeft><idCenter>113</idCenter><idRight>112</idRight><world>secret_mine</world></group>
+
+    <!--FRIENDLY ENCOUNTER-->
+    <group><id>155</id><type>normal</type><idLeft>null</idLeft><idCenter>175</idCenter><idRight>null</idRight><world>friend</world></group>
+
+    <!--HALLOWEEN-->
+    <group><id>156</id><type>elite</type><idLeft>null</idLeft><idCenter>252</idCenter><idRight>null</idRight><world>halloween</world></group>
+    <group><id>157</id><type>elite</type><idLeft>null</idLeft><idCenter>253</idCenter><idRight>null</idRight><world>halloween</world></group>
+    <group><id>158</id><type>elite</type><idLeft>null</idLeft><idCenter>254</idCenter><idRight>null</idRight><world>halloween</world></group>
+    <group><id>159</id><type>boss</type><idLeft>null</idLeft><idCenter>255</idCenter><idRight>null</idRight><world>halloween</world></group>
+
+    <!--TOWER-->
+    <group><id>160</id><type>elite</type><idLeft>null</idLeft><idCenter>258</idCenter><idRight>null</idRight><world>tower_entrance</world></group>
+    <group><id>161</id><type>elite</type><idLeft>null</idLeft><idCenter>259</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>162</id><type>elite</type><idLeft>null</idLeft><idCenter>260</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>163</id><type>elite</type><idLeft>null</idLeft><idCenter>261</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>164</id><type>elite</type><idLeft>null</idLeft><idCenter>262</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>165</id><type>elite</type><idLeft>null</idLeft><idCenter>263</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>166</id><type>elite</type><idLeft>null</idLeft><idCenter>264</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>167</id><type>elite</type><idLeft>null</idLeft><idCenter>265</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>168</id><type>elite</type><idLeft>null</idLeft><idCenter>266</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>169</id><type>elite</type><idLeft>null</idLeft><idCenter>267</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>170</id><type>elite</type><idLeft>null</idLeft><idCenter>268</idCenter><idRight>null</idRight><world>tower</world></group>
+    <group><id>171</id><type>elite</type><idLeft>null</idLeft><idCenter>269</idCenter><idRight>null</idRight><world>random</world></group>
+
+    <!--MOUNTAIN-->
+    <group><id>172</id><type>normal</type><idLeft>273</idLeft><idCenter>273</idCenter><idRight>273</idRight><world>mountainpass</world></group>
+    <group><id>173</id><type>normal</type><idLeft>null</idLeft><idCenter>274</idCenter><idRight>null</idRight><world>mountainpass</world></group>
+    <group><id>174</id><type>normal</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>275</idRight><world>mountainpass</world></group>
+    <group><id>175</id><type>normal</type><idLeft>276</idLeft><idCenter>277</idCenter><idRight>276</idRight><world>mountainpass</world></group>
+    <group><id>176</id><type>normal</type><idLeft>282</idLeft><idCenter>281</idCenter><idRight>281</idRight><world>mountainpass</world></group>
+    <group><id>177</id><type>normal</type><idLeft>287</idLeft><idCenter>288</idCenter><idRight>null</idRight><world>mountainpass</world></group>
+    <group><id>178</id><type>elite</type><idLeft>null</idLeft><idCenter>278</idCenter><idRight>279</idRight><world>mountainpass</world></group>
+    <group><id>179</id><type>elite</type><idLeft>null</idLeft><idCenter>283</idCenter><idRight>null</idRight><world>mountainpass</world></group>
+    <group><id>180</id><type>elite</type><idLeft>null</idLeft><idCenter>284</idCenter><idRight>null</idRight><world>mountainpass</world></group>
+    <group><id>181</id><type>boss</type><idLeft>276</idLeft><idCenter>285</idCenter><idRight>277</idRight><world>mountainpass</world></group>
+    <group><id>182</id><type>boss</type><idLeft>null</idLeft><idCenter>286</idCenter><idRight>null</idRight><world>mountainpass</world></group>
+
+    <!--SECRET ICE-->
+    <group><id>183</id><type>normal</type><idLeft>287</idLeft><idCenter>288</idCenter><idRight>287</idRight><world>secret_ice</world></group>
+    <group><id>184</id><type>elite</type><idLeft>null</idLeft><idCenter>289</idCenter><idRight>null</idRight><world>secret_ice</world></group>
+    <group><id>185</id><type>boss</type><idLeft>null</idLeft><idCenter>290</idCenter><idRight>null</idRight><world>secret_ice</world></group>
+
+    <!--RUNIC DUNGEON-->
+    <group><id>186</id><type>normal</type><idLeft>293</idLeft><idCenter>294</idCenter><idRight>293</idRight><world>runicdungeon</world></group>
+    <group><id>187</id><type>normal</type><idLeft>295</idLeft><idCenter>296</idCenter><idRight>null</idRight><world>runicdungeon</world></group>
+    <group><id>188</id><type>normal</type><idLeft>null</idLeft><idCenter>297</idCenter><idRight>null</idRight><world>runicdungeon</world></group>
+    <group><id>189</id><type>normal</type><idLeft>298</idLeft><idCenter>null</idCenter><idRight>299</idRight><world>runicdungeon</world></group>
+    <group><id>190</id><type>normal</type><idLeft>302</idLeft><idCenter>302</idCenter><idRight>302</idRight><world>runicdungeon</world></group>
+    <group><id>191</id><type>elite</type><idLeft>301</idLeft><idCenter>null</idCenter><idRight>300</idRight><world>runicdungeon</world></group>
+    <group><id>192</id><type>elite</type><idLeft>null</idLeft><idCenter>304</idCenter><idRight>null</idRight><world>runicdungeon</world></group>
+    <group><id>193</id><type>elite</type><idLeft>null</idLeft><idCenter>305</idCenter><idRight>null</idRight><world>runicdungeon</world></group>
+    <group><id>194</id><type>elite</type><idLeft>null</idLeft><idCenter>306</idCenter><idRight>null</idRight><world>runicdungeon</world></group>
+    <group><id>195</id><type>boss</type><idLeft>null</idLeft><idCenter>null</idCenter><idRight>303</idRight><world>runicdungeon</world></group>
+    <group><id>196</id><type>boss</type><idLeft>null</idLeft><idCenter>308</idCenter><idRight>null</idRight><world>runicdungeon</world></group>
+
+    <!--SECRET STEAM-->
+    <group><id>197</id><type>normal</type><idLeft>309</idLeft><idCenter>309</idCenter><idRight>309</idRight><world>secret_steam</world></group>
+    <group><id>198</id><type>elite</type><idLeft>null</idLeft><idCenter>310</idCenter><idRight>null</idRight><world>secret_steam</world></group>
+    <group><id>199</id><type>boss</type><idLeft>null</idLeft><idCenter>311</idCenter><idRight>null</idRight><world>secret_steam</world></group>
+
+    <!--LAND OF GIANTS-->
+    <group><id>200</id><type>normal</type><idLeft>null</idLeft><idCenter>313</idCenter><idRight>null</idRight><world>landofgiants</world></group>
+    <group><id>201</id><type>normal</type><idLeft>314</idLeft><idCenter>null</idCenter><idRight>315</idRight><world>landofgiants</world></group>
+    <group><id>202</id><type>normal</type><idLeft>316</idLeft><idCenter>316</idCenter><idRight>316</idRight><world>landofgiants</world></group>
+    <group><id>203</id><type>normal</type><idLeft>null</idLeft><idCenter>320</idCenter><idRight>null</idRight><world>landofgiants</world></group>
+    <group><id>204</id><type>normal</type><idLeft>null</idLeft><idCenter>321</idCenter><idRight>null</idRight><world>landofgiants</world></group>
+    <group><id>205</id><type>elite</type><idLeft>null</idLeft><idCenter>317</idCenter><idRight>null</idRight><world>landofgiants</world></group>
+    <group><id>206</id><type>elite</type><idLeft>null</idLeft><idCenter>318</idCenter><idRight>null</idRight><world>landofgiants</world></group>
+    <group><id>207</id><type>elite</type><idLeft>null</idLeft><idCenter>319</idCenter><idRight>null</idRight><world>landofgiants</world></group>
+    <group><id>208</id><type>elite</type><idLeft>null</idLeft><idCenter>325</idCenter><idRight>null</idRight><world>landofgiants</world></group>
+    <group><id>209</id><type>boss</type><idLeft>322</idLeft><idCenter>324</idCenter><idRight>323</idRight><world>landofgiants</world></group>
+    <group><id>210</id><type>boss</type><idLeft>null</idLeft><idCenter>326</idCenter><idRight>null</idRight><world>landofgiants</world></group>
+
+    <!--SECRET SKY-->
+    <group><id>211</id><type>normal</type><idLeft>327</idLeft><idCenter>327</idCenter><idRight>327</idRight><world>secret_sky</world></group>
+    <group><id>212</id><type>elite</type><idLeft>327</idLeft><idCenter>328</idCenter><idRight>327</idRight><world>secret_sky</world></group>
+    <group><id>213</id><type>boss</type><idLeft>329</idLeft><idCenter>329</idCenter><idRight>329</idRight><world>secret_sky</world></group>
+
+    <!--HALLOWEEN-->
+    <group><id>214</id><type>elite</type><idLeft>null</idLeft><idCenter>252</idCenter><idRight>null</idRight><world>tournamenthalloween</world></group>
+    <group><id>215</id><type>elite</type><idLeft>null</idLeft><idCenter>253</idCenter><idRight>null</idRight><world>tournamenthalloween</world></group>
+    <group><id>216</id><type>elite</type><idLeft>null</idLeft><idCenter>254</idCenter><idRight>null</idRight><world>tournamenthalloween</world></group>
+    <group><id>217</id><type>boss</type><idLeft>null</idLeft><idCenter>255</idCenter><idRight>null</idRight><world>tournamenthalloween</world></group>
+
+
+</groups>
